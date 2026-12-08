@@ -103,3 +103,21 @@ arithmetic, subject to the implementations and runtimes. The mathematical proof
 must separately show that its physical cases reach these interfaces and that
 the weighted strip inclusion covers arbitrary lengths. Passing these programs
 is not a graph census proof or a proof-assistant formalization.
+
+## Separate rooted-colouring extension (v1.1.0)
+
+The [order-44 extension](extensions/order44-rooted/README.md) supplies and
+independently verifies 2,046 original rooted majority colourings, covering
+every edge of the 31 published order-44 snarks of oddness four and cyclic
+connectivity exactly four. Its original graph input, primary-paper labelled
+adjacency lists, solved masks, original search program and provenance are
+bundled separately. Run:
+
+```sh
+python3 extensions/order44-rooted/verify.py
+```
+
+This uses Python's standard library only. See the extension README for exact
+scope, source citations, labels and optional live-source/solver replay. The
+core `python3 run.py` command and its 25 jobs remain unchanged; the v1.0.0 tag
+and release assets retain their original bytes.

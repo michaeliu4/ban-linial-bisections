@@ -1,0 +1,45 @@
+{
+  "description": "Order-44 extension inputs and verifier; paths relative to this directory.",
+  "files": [
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1560,
+      "sha256": "69fbf2f49071bf25473767df72ad9e87deb195e538a4b770d32624ce96c7dd41"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5508,
+      "sha256": "a224e62b4897e58ea34a950b67ef3f62bd571fa3961211c5ff1046cc87d0a25c"
+    },
+    {
+      "path": "paper-adjacency.json",
+      "bytes": 70591,
+      "sha256": "ae110e1ad304ff3d5999339c93b77a1635f82cdc13444f75e165055c870e1982"
+    },
+    {
+      "path": "rooted_check.cpp",
+      "bytes": 5079,
+      "sha256": "f54578499426fa7016fe040e2d0972b21d9cb31d0c9be83cb5fd8b6391d355a3"
+    },
+    {
+      "path": "snarks_44.04.oddness4.cyc4.g6",
+      "bytes": 4960,
+      "sha256": "d701f0cffce5aaba17315d2d9d3851bb747c4e1ece3e2cf188522237b388a0ef"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 453,
+      "sha256": "47f5f0e3e0b21162e2b22e46fc65d6edf617c12f7b09772e530263812616b9d1"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 8639,
+      "sha256": "6acf7074fb5bd6c825aee89bd2956553f8130183c0452b64fd3d0d213d75eda3"
+    },
+    {
+      "path": "witnesses.json",
+      "bytes": 56726,
+      "sha256": "d24aee12a6584d57d0f3000ad3bba32dd5df93ec55bd9f2e2184a2fbe3c70a3d"
+    }
+  ]
+}

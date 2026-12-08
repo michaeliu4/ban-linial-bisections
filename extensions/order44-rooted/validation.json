@@ -1,0 +1,16 @@
+{
+  "command": "python3 extensions/order44-rooted/verify.py --check-sources --regenerate",
+  "date": "2026-12-08",
+  "python": "3.14.2",
+  "result": {
+    "passed": true,
+    "graphs": 31,
+    "edges_per_graph": 66,
+    "original_witnesses_verified": 2046,
+    "perfect_matchings_checked": 2046,
+    "primary_labelled_graph_matches": 31,
+    "negative_controls_passed": 4,
+    "live_sources_checked": true,
+    "original_solver_regenerated": true
+  }
+}
