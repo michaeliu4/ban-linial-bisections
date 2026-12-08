@@ -1,0 +1,26 @@
+{
+  "description": "Original solved rooted-colouring witnesses, not newly substituted solutions.",
+  "source_graph_data": "https://houseofgraphs.org/data/snarks/oddness4/snarks_44.04.oddness4.cyc4.g6",
+  "source_index": "https://houseofgraphs.org/meta-directory/snarks#oddness_4",
+  "primary_paper": {
+    "authors": [
+      "Jan Goedgebeur",
+      "Edita M\u00e1\u010dajov\u00e1",
+      "Martin \u0160koviera"
+    ],
+    "title": "The smallest nontrivial snarks of oddness 4",
+    "journal": "Discrete Applied Mathematics",
+    "volume": 277,
+    "year": 2020,
+    "pages": "139\u2013162",
+    "doi": "https://doi.org/10.1016/j.dam.2019.09.020",
+    "preprint": "https://arxiv.org/abs/1901.10911",
+    "classification": "Theorem 6",
+    "labelled_inputs": "Appendix 2"
+  },
+  "original_witness_results_sha256": "49980d4bde3a584f21117581e4e84e37c15662e9ba39b4852e02e82d03746961",
+  "witness_adaptation": "Removed the local installation path labelg_realpath; all graph records, 2046 positive masks, solver statistics and other source metadata are retained.",
+  "solver_adaptation": "None; rooted_check.cpp is the original solver byte-for-byte.",
+  "paper_adjacency_adaptation": "Parsed only mathematical adjacency lists from Appendix 2, in published order. No article prose, personal contacts or account records are distributed.",
+  "graph_labels": "File records 1..31 and vertices 0..43 are relative to the exact bundled graph6 input. Edge indices 0..65 enumerate present edges by increasing upper endpoint j then lower endpoint i. The inserted root is 44."
+}
