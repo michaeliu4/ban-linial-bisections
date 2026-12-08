@@ -1,0 +1,143 @@
+[
+  {
+    "name": "marked-square-transfer",
+    "runtime": "node",
+    "program": "checks/marked-square-transfer.js",
+    "expected_json": "expected/marked-square-transfer.json"
+  },
+  {
+    "name": "petersen-triangle-expansions",
+    "runtime": "node",
+    "program": "checks/petersen-triangle-expansions.js",
+    "expected_json": "expected/petersen-triangle-expansions.json"
+  },
+  {
+    "name": "strip-inclusion",
+    "runtime": "node",
+    "program": "checks/strip-inclusion.js",
+    "expected_json": "expected/strip-inclusion.json"
+  },
+  {
+    "name": "strip-first-return",
+    "runtime": "node",
+    "program": "checks/strip-first-return.js",
+    "expected_json": "expected/strip-first-return.json"
+  },
+  {
+    "name": "strip-two-guards",
+    "runtime": "node",
+    "program": "checks/strip-two-guards.js",
+    "expected_json": "expected/strip-two-guards.json"
+  },
+  {
+    "name": "strip-triangular-mates",
+    "runtime": "node",
+    "program": "checks/strip-triangular-mates.js",
+    "expected_json": "expected/strip-triangular-mates.json"
+  },
+  {
+    "name": "two-active-tree",
+    "runtime": "node",
+    "program": "checks/two-active-tree.js",
+    "expected_json": "expected/two-active-tree.json"
+  },
+  {
+    "name": "twelve-site-adjacency",
+    "runtime": "node",
+    "program": "checks/twelve-site-adjacency.js",
+    "expected_json": "expected/twelve-site-adjacency.json"
+  },
+  {
+    "name": "strip-termination",
+    "runtime": "node",
+    "program": "checks/strip-termination.js",
+    "expected_json": "expected/strip-termination.json"
+  },
+  {
+    "name": "square-base",
+    "runtime": "node",
+    "program": "checks/square-base.cjs",
+    "expected_json": "expected/square-base.json"
+  },
+  {
+    "name": "adjacent-triangles",
+    "runtime": "node",
+    "program": "checks/adjacent-triangles.js",
+    "expected_json": "expected/adjacent-triangles.json"
+  },
+  {
+    "name": "square-endpoints",
+    "runtime": "node",
+    "program": "checks/square-endpoints.js",
+    "expected_json": "expected/square-endpoints.json"
+  },
+  {
+    "name": "twelve-site-caps",
+    "runtime": "node",
+    "program": "checks/twelve-site-caps.js",
+    "expected_json": "expected/twelve-site-caps.json"
+  },
+  {
+    "name": "bowtie-crosscheck",
+    "runtime": "node",
+    "program": "checks/bowtie-crosscheck.js",
+    "expected_json": "expected/bowtie-crosscheck.json"
+  },
+  {
+    "name": "check_reduction_r1",
+    "runtime": "python",
+    "program": "checks/check_reduction_r1.py",
+    "certificate": "r1-witnesses.json",
+    "expected_certificate": "data/r1-witnesses.json"
+  },
+  {
+    "name": "check_terminal_caps",
+    "runtime": "python",
+    "program": "checks/check_terminal_caps.py"
+  },
+  {
+    "name": "check_negative_caps",
+    "runtime": "python",
+    "program": "checks/check_negative_caps.py"
+  },
+  {
+    "name": "check_strip",
+    "runtime": "python",
+    "program": "checks/check_strip.py"
+  },
+  {
+    "name": "check_seed",
+    "runtime": "python",
+    "program": "checks/check_seed.py"
+  },
+  {
+    "name": "check_port_adjacency",
+    "runtime": "python",
+    "program": "checks/check_port_adjacency.py"
+  },
+  {
+    "name": "check_sparse",
+    "runtime": "python",
+    "program": "checks/check_sparse.py"
+  },
+  {
+    "name": "check_active",
+    "runtime": "python",
+    "program": "checks/check_active.py"
+  },
+  {
+    "name": "check_proper_exterior",
+    "runtime": "python",
+    "program": "checks/check_proper_exterior.py"
+  },
+  {
+    "name": "check_sign_rings",
+    "runtime": "python",
+    "program": "checks/check_sign_rings.py"
+  },
+  {
+    "name": "check_neutral_switch",
+    "runtime": "python",
+    "program": "checks/check_neutral_switch.py"
+  }
+]

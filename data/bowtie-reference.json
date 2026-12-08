@@ -1,0 +1,104 @@
+{
+  "rawSix": [
+    [
+      1,
+      6,
+      18,
+      1
+    ],
+    [
+      1,
+      7,
+      14,
+      1
+    ],
+    [
+      1,
+      8,
+      10,
+      1
+    ],
+    [
+      2,
+      7,
+      24,
+      1
+    ],
+    [
+      2,
+      8,
+      18,
+      1
+    ],
+    [
+      2,
+      9,
+      10,
+      1
+    ]
+  ],
+  "private": {
+    "tot": 11520,
+    "good": 11264,
+    "exceptions": {
+      "0:2": 64,
+      "1:3": 64,
+      "4:6": 64,
+      "5:7": 64
+    },
+    "bad": {},
+    "cache": 1008
+  },
+  "sparse": {
+    "one": {
+      "tot": 1536,
+      "nfail": 0,
+      "fail": [],
+      "cache": 208
+    },
+    "zero": {
+      "tot": 1536,
+      "nfail": 0,
+      "fail": [],
+      "cache": 400
+    },
+    "pair": {
+      "tot": 22144,
+      "nfail": 0,
+      "fail": [],
+      "cache": 2016
+    },
+    "d2": {
+      "tot": 17152,
+      "nfail": 0,
+      "fail": [],
+      "cache": 3346
+    },
+    "two": {
+      "tot": 596480,
+      "nfail": 0,
+      "fail": [],
+      "cache": 38578
+    },
+    "tripath": {
+      "tot": 186880,
+      "nfail": 0,
+      "fail": [],
+      "cache": 48946
+    }
+  },
+  "adjacency": {
+    "profiles": 529536,
+    "possibleBadTypes": 50,
+    "allBadComponents": [
+      0,
+      0
+    ]
+  },
+  "twins": {
+    "tot": 0,
+    "bad": {},
+    "pairs": []
+  },
+  "opposite": 504
+}

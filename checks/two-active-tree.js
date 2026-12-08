@@ -1,0 +1,6 @@
+'use strict';
+// Run node two-active-tree.js. True (uncontracted) ten-site tree and boundary incidences.
+const C={"E":[[0,1],[0,2],[0,3],[1,4],[1,5],[2,6],[2,7],[3,8],[3,9]],"F":[[4,0],[4,1],[5,0],[5,1],[6,0],[6,1],[7,0],[7,1],[8,0],[8,1],[9,0],[9,1]],"n":10},words=(C,x,y,d)=>{let W=[];let {E,F,n}=C;for(let m=0;m<(1<<n);m++){let b=Array.from({length:n},(_,i)=>m>>i&1);if(b.reduce((s,z)=>s+z,0)*2-n!==d)continue;let deg=Array(n).fill(0);for(let [u,v] of E)if(b[u]===b[v]){deg[u]++;deg[v]++}for(let k=0;k<F.length;k++){let [u,c]=F[k];if(b[u]===(c^+x.includes(k)))deg[u]+=y.includes(k)?3:1}if(Math.max(...deg)<=1)W.push(b.map(x=>x?'+':'-').join(''))}return W};
+let checked={},bad=[];function ck(k,a,b,d){checked[k]=(checked[k]||0)+1;if(!words(C,a,b,d).length)bad.push([k,a,b,d])}
+for(let i=0;i<12;i++){let s=C.F[i][1]*2-1;ck('oneChargeTwo',[i],[i],2*s);ck('oneChargeZero',[i],[i],0);ck('oldPortGuard',[],[i],2*s);for(let j=0;j<i;j++)if(C.F[i][0]!==C.F[j][0]){let e=C.F[j][1]*2-1;ck('properPath',[i,j],[i,j],e===s?2*s:0);if(e!==s)continue;ck('twoChargeFour',[i,j],[i,j],4*s);for(let k=0;k<j;k++)if(C.F[k][1]===C.F[i][1])ck('threeChargeFour',[i,j,k],[i,j,k],4*s)}}
+console.log(JSON.stringify({checked,bad}));if(bad.length)throw Error('failed cap');

@@ -1,0 +1,405 @@
+{
+  "vertices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "J",
+    "L",
+    "M",
+    "N",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "a",
+    "b",
+    "f",
+    "j",
+    "l",
+    "m",
+    "mu",
+    "n",
+    "nu",
+    "q",
+    "r",
+    "s",
+    "t",
+    "tau"
+  ],
+  "edges": [
+    [
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ],
+    [
+      "C",
+      "J"
+    ],
+    [
+      "D",
+      "L"
+    ],
+    [
+      "D",
+      "M"
+    ],
+    [
+      "D",
+      "N"
+    ],
+    [
+      "J",
+      "L"
+    ],
+    [
+      "A",
+      "q"
+    ],
+    [
+      "B",
+      "r"
+    ],
+    [
+      "q",
+      "r"
+    ],
+    [
+      "q",
+      "t"
+    ],
+    [
+      "A",
+      "a"
+    ],
+    [
+      "B",
+      "b"
+    ],
+    [
+      "J",
+      "j"
+    ],
+    [
+      "L",
+      "l"
+    ],
+    [
+      "M",
+      "mu"
+    ],
+    [
+      "M",
+      "m"
+    ],
+    [
+      "N",
+      "nu"
+    ],
+    [
+      "N",
+      "n"
+    ],
+    [
+      "r",
+      "s"
+    ],
+    [
+      "t",
+      "f"
+    ],
+    [
+      "t",
+      "tau"
+    ],
+    [
+      "X",
+      "Y"
+    ],
+    [
+      "l",
+      "nu"
+    ],
+    [
+      "tau",
+      "s"
+    ],
+    [
+      "Y",
+      "W"
+    ],
+    [
+      "n",
+      "b"
+    ],
+    [
+      "X",
+      "f"
+    ],
+    [
+      "tau",
+      "mu"
+    ],
+    [
+      "X",
+      "Z"
+    ],
+    [
+      "Y",
+      "nu"
+    ],
+    [
+      "j",
+      "s"
+    ],
+    [
+      "j",
+      "Z"
+    ],
+    [
+      "a",
+      "W"
+    ],
+    [
+      "n",
+      "W"
+    ],
+    [
+      "m",
+      "f"
+    ],
+    [
+      "l",
+      "Z"
+    ],
+    [
+      "m",
+      "b"
+    ],
+    [
+      "a",
+      "mu"
+    ]
+  ],
+  "initial": {
+    "positive_vertices": [
+      "C",
+      "D",
+      "X",
+      "Y",
+      "a",
+      "j",
+      "l",
+      "m",
+      "n",
+      "r",
+      "t",
+      "tau"
+    ],
+    "charge": -2,
+    "monochromatic_edges": [
+      [
+        "A",
+        "q"
+      ],
+      [
+        "B",
+        "b"
+      ],
+      [
+        "J",
+        "L"
+      ],
+      [
+        "M",
+        "mu"
+      ],
+      [
+        "N",
+        "nu"
+      ],
+      [
+        "X",
+        "Y"
+      ],
+      [
+        "t",
+        "tau"
+      ]
+    ],
+    "matching_count": 7,
+    "max_monochromatic_degree": 1,
+    "good_positive_centres": [
+      "C",
+      "D"
+    ],
+    "links": [
+      {
+        "centres": [
+          "C",
+          "D"
+        ],
+        "shared_arms": [],
+        "matching_links": [
+          [
+            "J",
+            "L"
+          ]
+        ]
+      }
+    ]
+  },
+  "neutral_switch_vertices": [
+    "B",
+    "q",
+    "r",
+    "t"
+  ],
+  "after_neutral_switch": {
+    "positive_vertices": [
+      "B",
+      "C",
+      "D",
+      "X",
+      "Y",
+      "a",
+      "j",
+      "l",
+      "m",
+      "n",
+      "q",
+      "tau"
+    ],
+    "charge": -2,
+    "monochromatic_edges": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "J",
+        "L"
+      ],
+      [
+        "M",
+        "mu"
+      ],
+      [
+        "N",
+        "nu"
+      ],
+      [
+        "X",
+        "Y"
+      ],
+      [
+        "f",
+        "t"
+      ],
+      [
+        "r",
+        "s"
+      ]
+    ],
+    "matching_count": 7,
+    "max_monochromatic_degree": 1,
+    "good_positive_centres": [
+      "D",
+      "tau"
+    ],
+    "links": [
+      {
+        "centres": [
+          "D",
+          "tau"
+        ],
+        "shared_arms": [],
+        "matching_links": [
+          [
+            "M",
+            "mu"
+          ]
+        ]
+      }
+    ]
+  },
+  "direct_repair_additional_flips": [
+    "C",
+    "D",
+    "J",
+    "M",
+    "N"
+  ],
+  "after_direct_repair": {
+    "positive_vertices": [
+      "B",
+      "J",
+      "M",
+      "N",
+      "X",
+      "Y",
+      "a",
+      "j",
+      "l",
+      "m",
+      "n",
+      "q",
+      "tau"
+    ],
+    "charge": 0,
+    "monochromatic_edges": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D",
+        "L"
+      ],
+      [
+        "J",
+        "j"
+      ],
+      [
+        "M",
+        "m"
+      ],
+      [
+        "N",
+        "n"
+      ],
+      [
+        "X",
+        "Y"
+      ],
+      [
+        "f",
+        "t"
+      ],
+      [
+        "r",
+        "s"
+      ]
+    ],
+    "matching_count": 8,
+    "max_monochromatic_degree": 1,
+    "good_positive_centres": [
+      "q"
+    ],
+    "links": []
+  },
+  "graph_checks": {
+    "n": 26,
+    "m": 39,
+    "simple": true,
+    "connected": true,
+    "cubic": true,
+    "bridges": [],
+    "girth": 5
+  },
+  "scope": "Control against overbroad full-component preservation only. Global no-exactness and least-fork optimality premises are not asserted."
+}

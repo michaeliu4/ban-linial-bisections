@@ -1,0 +1,30 @@
+{
+  "proper": {
+    "physical_direct_graphs": 3209,
+    "second_neighbour_sets": 20,
+    "eligible_pin_pairs": 26
+  },
+  "active": {
+    "individually_covered": 112,
+    "single_move_fails": 32,
+    "reciprocal_legal_repaired": 16,
+    "four_remaining_active_spare_pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        5
+      ]
+    ]
+  }
+}

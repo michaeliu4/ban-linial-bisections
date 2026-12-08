@@ -1,0 +1,7 @@
+'use strict';
+// Exact cap for one central triangle with three two-leaf arms (not a host census).
+const G={"E":[[0,1],[1,2],[2,0],[0,3],[1,4],[2,5],[3,6],[3,7],[4,8],[4,9],[5,10],[5,11]],"F":[[6,0],[6,1],[7,0],[7,1],[8,0],[8,1],[9,0],[9,1],[10,0],[10,1],[11,0],[11,1]],"n":12};
+const caps=(C,x,y,d)=>{let W=[];let {E,F,n}=C;for(let m=0;m<(1<<n);m++){let b=Array.from({length:n},(_,i)=>m>>i&1);if(b.reduce((s,z)=>s+z,0)*2-n!==d)continue;let deg=Array(n).fill(0);for(let [u,v] of E)if(b[u]===b[v]){deg[u]++;deg[v]++}for(let k=0;k<F.length;k++){let [u,c]=F[k];if(b[u]===(c^+x.includes(k)))deg[u]+=y.includes(k)?3:1}if(Math.max(...deg)<=1)W.push(b.map(x=>x?'+':'-').join(''))}return W};
+let native={},one=0,pair=0,tripod=0,nearestTriple=0,failed=[];for(let h=-12;h<=12;h+=2){let x=caps(G,[],[],h);if(x.length)native[h]=x.length}
+for(let i=0;i<12;i++){let e=(i%2)*2-1;for(let d of [0,2*e]){one++;if(!caps(G,[i],[i,i^1],d).length)failed.push(['one',i,d])}for(let j=0;j<i;j++){if((i>>1)===(j>>1))continue;let same=(i&1)===(j&1);pair++;if(!caps(G,[i,j],[i,i^1,j,j^1],same?2*e:0).length)failed.push(['pair',i,j]);if(!same)continue;nearestTriple++;if(!caps(G,[i,j],[i,i^1,j,j^1],2*e).length)failed.push(['nearest-two-same',i,j]);for(let k=0;k<j;k++){if((k&1)!==(i&1))continue;let a=[i,j,k];tripod++;if(!a.some(z=>{let x=a.filter(v=>v!==z);return caps(G,x,a.concat(x.map(v=>v^1)),2*e).length}))failed.push(['tripod',a])}}}
+if(failed.length)throw Error(JSON.stringify(failed));let out={native,one,pair,nearestTriple,tripod,failed};console.log(JSON.stringify(out,null,2));

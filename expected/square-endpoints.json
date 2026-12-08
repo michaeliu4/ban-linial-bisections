@@ -1,0 +1,22 @@
+{
+  "squareWirings": [
+    12,
+    12,
+    6,
+    12,
+    6,
+    12,
+    12,
+    6,
+    12,
+    12,
+    6,
+    12
+  ],
+  "diamond": 8,
+  "digon": 8,
+  "crossedMixedRows": [
+    4,
+    4
+  ]
+}

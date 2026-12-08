@@ -1,0 +1,204 @@
+{
+  "python": "3.14.2",
+  "node": "v25.2.1",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "checks": [
+    {
+      "name": "marked-square-transfer",
+      "exit_code": 0,
+      "seconds": 0.037,
+      "log": "marked-square-transfer.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "petersen-triangle-expansions",
+      "exit_code": 0,
+      "seconds": 0.043,
+      "log": "petersen-triangle-expansions.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "strip-inclusion",
+      "exit_code": 0,
+      "seconds": 0.066,
+      "log": "strip-inclusion.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "strip-first-return",
+      "exit_code": 0,
+      "seconds": 0.19,
+      "log": "strip-first-return.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "strip-two-guards",
+      "exit_code": 0,
+      "seconds": 0.174,
+      "log": "strip-two-guards.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "strip-triangular-mates",
+      "exit_code": 0,
+      "seconds": 0.171,
+      "log": "strip-triangular-mates.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "two-active-tree",
+      "exit_code": 0,
+      "seconds": 0.104,
+      "log": "two-active-tree.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "twelve-site-adjacency",
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log": "twelve-site-adjacency.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "strip-termination",
+      "exit_code": 0,
+      "seconds": 7.579,
+      "log": "strip-termination.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "square-base",
+      "exit_code": 0,
+      "seconds": 0.038,
+      "log": "square-base.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "adjacent-triangles",
+      "exit_code": 0,
+      "seconds": 0.03,
+      "log": "adjacent-triangles.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "square-endpoints",
+      "exit_code": 0,
+      "seconds": 0.03,
+      "log": "square-endpoints.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "twelve-site-caps",
+      "exit_code": 0,
+      "seconds": 0.34,
+      "log": "twelve-site-caps.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "bowtie-crosscheck",
+      "exit_code": 0,
+      "seconds": 0.07,
+      "log": "bowtie-crosscheck.log",
+      "matches_expected_json": true,
+      "passed": true
+    },
+    {
+      "name": "check_reduction_r1",
+      "exit_code": 0,
+      "seconds": 1.055,
+      "log": "check_reduction_r1.log",
+      "matches_expected_witnesses": true,
+      "passed": true
+    },
+    {
+      "name": "check_terminal_caps",
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log": "check_terminal_caps.log",
+      "passed": true
+    },
+    {
+      "name": "check_negative_caps",
+      "exit_code": 0,
+      "seconds": 2.509,
+      "log": "check_negative_caps.log",
+      "passed": true
+    },
+    {
+      "name": "check_strip",
+      "exit_code": 0,
+      "seconds": 0.666,
+      "log": "check_strip.log",
+      "passed": true
+    },
+    {
+      "name": "check_seed",
+      "exit_code": 0,
+      "seconds": 0.184,
+      "log": "check_seed.log",
+      "passed": true
+    },
+    {
+      "name": "check_port_adjacency",
+      "exit_code": 0,
+      "seconds": 6.449,
+      "log": "check_port_adjacency.log",
+      "passed": true
+    },
+    {
+      "name": "check_sparse",
+      "exit_code": 0,
+      "seconds": 12.826,
+      "log": "check_sparse.log",
+      "passed": true
+    },
+    {
+      "name": "check_active",
+      "exit_code": 0,
+      "seconds": 7.327,
+      "log": "check_active.log",
+      "passed": true
+    },
+    {
+      "name": "check_proper_exterior",
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "check_proper_exterior.log",
+      "passed": true
+    },
+    {
+      "name": "check_sign_rings",
+      "exit_code": 0,
+      "seconds": 0.019,
+      "log": "check_sign_rings.log",
+      "passed": true
+    },
+    {
+      "name": "check_neutral_switch",
+      "exit_code": 0,
+      "seconds": 0.02,
+      "log": "check_neutral_switch.log",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "total_seconds": 40.023,
+  "package_controls": {
+    "altered_input_rejected": true,
+    "assertion_disabled_mode_rejected": true,
+    "clean_extraction": true
+  }
+}

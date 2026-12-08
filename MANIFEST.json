@@ -1,0 +1,245 @@
+{
+  "description": "Runtime code, mathematical data, expected outputs and reproduction metadata. Paths are relative to this archive.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 28,
+      "sha256": "90eafac535a388eb84b99414b257212570dfa7aee61ee2519d7928fe364e4c23"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 12951,
+      "sha256": "1e1d7dcea622203688af21a82610a5b5e636d02ea22ba890270d8acd9e526811"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5956,
+      "sha256": "a5101235975abb7bbbcad25dec4e8ea6e2a22b66ed43be87a7b55e3cc6539b8b"
+    },
+    {
+      "path": "checks/adjacent-triangles.js",
+      "bytes": 1891,
+      "sha256": "f8d946cd374d3f1e2bc39fc51270fed3c368140cab17405d68f70640b3feec9b"
+    },
+    {
+      "path": "checks/bowtie-crosscheck.js",
+      "bytes": 3572,
+      "sha256": "05161da6219a92252abb14c689cefd01dd171c7eb2ff9779cd304f9597b08d11"
+    },
+    {
+      "path": "checks/check_active.py",
+      "bytes": 4862,
+      "sha256": "dfdbd9c32ae8c2b76ab3f0b304f4a12e6a6b2e413010f238c1df5ec24ce9cf06"
+    },
+    {
+      "path": "checks/check_negative_caps.py",
+      "bytes": 7685,
+      "sha256": "5ab7d01f97270264de6e36ab978ccd2788066327898718895649da842832762e"
+    },
+    {
+      "path": "checks/check_neutral_switch.py",
+      "bytes": 2923,
+      "sha256": "1b699322280c58e36aa602ef6b9e8da1450b1f5bf4790baa6f959e8e2a1a1632"
+    },
+    {
+      "path": "checks/check_port_adjacency.py",
+      "bytes": 4934,
+      "sha256": "5aedda2924f2ae68174ed397422d8fbdfa7ab2609446cf268108149f35c5affe"
+    },
+    {
+      "path": "checks/check_proper_exterior.py",
+      "bytes": 2575,
+      "sha256": "b76ec3ecd1058540edc35c8b918bc2f9243231a7ebccfa78198cde21004e57e1"
+    },
+    {
+      "path": "checks/check_reduction_r1.py",
+      "bytes": 9199,
+      "sha256": "db63afb4b9d56842591ed4bea2f8fe67ba275584b1885cd7dd927aa56428d3d3"
+    },
+    {
+      "path": "checks/check_seed.py",
+      "bytes": 2163,
+      "sha256": "24c75a9ee5ea5b6e0595c47b58783aa2029d6edc754a8cb848d2bcaad0534f7e"
+    },
+    {
+      "path": "checks/check_sign_rings.py",
+      "bytes": 4375,
+      "sha256": "470efb758c88e3d2e57eb76f62c8ebc3725e824512f9fcd4b1e0365a56da863b"
+    },
+    {
+      "path": "checks/check_sparse.py",
+      "bytes": 6576,
+      "sha256": "b8a4ff000420d523be465ed058aaffde717b104ab963f008e877b4718bac5719"
+    },
+    {
+      "path": "checks/check_strip.py",
+      "bytes": 6904,
+      "sha256": "bd718d99fff05dd1ea15513f6164dcc4abc384d57b645da59e794cb6925e626e"
+    },
+    {
+      "path": "checks/check_terminal_caps.py",
+      "bytes": 2187,
+      "sha256": "17c520d7bf37c947518aaab0951f59964443eaadaf8ebb612df460ba9322f90c"
+    },
+    {
+      "path": "checks/marked-square-transfer.js",
+      "bytes": 3634,
+      "sha256": "f4bc0e4591eefdd1dd424b7450b86191eec96711eb32b948f6e32436318afcec"
+    },
+    {
+      "path": "checks/petersen-triangle-expansions.js",
+      "bytes": 2961,
+      "sha256": "fdd039c6caebffb8ef474c97f3951fa37d8ed56f2be1d33a0a6edf755b4b9b1e"
+    },
+    {
+      "path": "checks/square-base.cjs",
+      "bytes": 1057,
+      "sha256": "622cb0b49baf2a022fea02417110cd5d70d20057909ebecc2eee5adbbb1cc942"
+    },
+    {
+      "path": "checks/square-endpoints.js",
+      "bytes": 2158,
+      "sha256": "46c4a2ff10baeb64cfc5f313d82ca0eb8fe2d94a6a9e9bf26af74c18552f5cae"
+    },
+    {
+      "path": "checks/strip-first-return.js",
+      "bytes": 5126,
+      "sha256": "9fafd6238b8ddc8cfec051b1f65218c2a9ad9056c18b0fe840b4d2cb412df891"
+    },
+    {
+      "path": "checks/strip-inclusion.js",
+      "bytes": 3399,
+      "sha256": "0939ac4300ebe9faa4c97370dca251820ecb8e22f64efa4373ed025161dc3505"
+    },
+    {
+      "path": "checks/strip-termination.js",
+      "bytes": 13101,
+      "sha256": "6d620286cedf7884ea66af643717edb15c9e4f1e4e5a6a26f7e39ffb17215969"
+    },
+    {
+      "path": "checks/strip-triangular-mates.js",
+      "bytes": 1083,
+      "sha256": "979062dfc40217c0d88bb191910245314446b0de682bb15c5bc677681576442b"
+    },
+    {
+      "path": "checks/strip-two-guards.js",
+      "bytes": 4011,
+      "sha256": "ddc05a0e6d845ee60a2490409b21a130859ae4f9dd7802a3254e74a477e5ebbf"
+    },
+    {
+      "path": "checks/twelve-site-adjacency.js",
+      "bytes": 3986,
+      "sha256": "7df886f7759a9953c65134be999001a36f38e379327e684f721d5ba70ac42ac2"
+    },
+    {
+      "path": "checks/twelve-site-caps.js",
+      "bytes": 1560,
+      "sha256": "b0024c614883ca2f3f404d305dab7ec3ea31835d2f4c7ae57fdc0e9219f65405"
+    },
+    {
+      "path": "checks/two-active-tree.js",
+      "bytes": 1246,
+      "sha256": "b77a40edeabc4dbf879d29fad1db04d12744509542e1d5f2c8711bf6a61103ed"
+    },
+    {
+      "path": "data/bowtie-reference.json",
+      "bytes": 1303,
+      "sha256": "3ab56eda4ff0bce1fa63691d0aaa14a3319341a387ed3939ab8893540d245811"
+    },
+    {
+      "path": "data/marked-square-witnesses.json",
+      "bytes": 57001,
+      "sha256": "196b30159161d14cc6cd1fbea894bfaad5fffcfb8cb921cbecc58172aff780ac"
+    },
+    {
+      "path": "data/neutral-switch-26.json",
+      "bytes": 4560,
+      "sha256": "31cc313a5b6e35943aa40e0624b1348aeb161e0a75c0f6c6ed844f291e1cb4fc"
+    },
+    {
+      "path": "data/r1-witnesses.json",
+      "bytes": 193790,
+      "sha256": "612a05f606575af7a2c6eb50c67c202aa3feed578b96474898378f0999447870"
+    },
+    {
+      "path": "expected/adjacent-triangles.json",
+      "bytes": 1140,
+      "sha256": "907b1a445cba627384389df5b9da00f0680cd2f37fa81e631828051fef0ecbe9"
+    },
+    {
+      "path": "expected/bowtie-crosscheck.json",
+      "bytes": 438,
+      "sha256": "ad975ba03d5553909e5b33cd58a43e4cadb2f5493eff5879a2c656676b18d057"
+    },
+    {
+      "path": "expected/marked-square-transfer.json",
+      "bytes": 44,
+      "sha256": "593465b7b25565d309c02b28ff2fe29c6fbcdbb044548b984f3d66d03ced002e"
+    },
+    {
+      "path": "expected/petersen-triangle-expansions.json",
+      "bytes": 167760,
+      "sha256": "ebda0f2d92dcde5f31b4928901966ee8a804e0e379290faca07ad3ea86111beb"
+    },
+    {
+      "path": "expected/square-base.json",
+      "bytes": 528,
+      "sha256": "2f9b1634d1ba40c80f651fbc534d4bc66ef7fdb4e6071aabf0808878a09e4227"
+    },
+    {
+      "path": "expected/square-endpoints.json",
+      "bytes": 192,
+      "sha256": "f2c1224506060d45f2da203c8f11c07e0e92f376200c566386997cd9982ba0d6"
+    },
+    {
+      "path": "expected/strip-first-return.json",
+      "bytes": 120,
+      "sha256": "06ff90353d9a9704c48b84a1dde6dfca0c41cf642eea677a1038f5bf39347d6f"
+    },
+    {
+      "path": "expected/strip-inclusion.json",
+      "bytes": 846,
+      "sha256": "4e1b084dfe658721f873bebc9a46f657218c526994d4220d15c7a919e2317ac1"
+    },
+    {
+      "path": "expected/strip-termination.json",
+      "bytes": 1303,
+      "sha256": "3ab56eda4ff0bce1fa63691d0aaa14a3319341a387ed3939ab8893540d245811"
+    },
+    {
+      "path": "expected/strip-triangular-mates.json",
+      "bytes": 37,
+      "sha256": "d22a854ff386c445e813dac87931eeee6428da5b66e800dec339393e7d3011b5"
+    },
+    {
+      "path": "expected/strip-two-guards.json",
+      "bytes": 36,
+      "sha256": "4bf70a905e3d7de13287f2628384197e1c3cd0ded8137e7e7a0b97b868e33f25"
+    },
+    {
+      "path": "expected/twelve-site-adjacency.json",
+      "bytes": 36090,
+      "sha256": "e7f2ef94aee4f9f28bda2b744b32c41d9a693a17d4bdffa71fd15f996715e0e7"
+    },
+    {
+      "path": "expected/twelve-site-caps.json",
+      "bytes": 153,
+      "sha256": "bfc68a8f36b8592b94ccfd0fbf952411435b3176fd6ae33df7cbb7492f1c8beb"
+    },
+    {
+      "path": "expected/two-active-tree.json",
+      "bytes": 182,
+      "sha256": "add53743cd4f271f3f005cd2a0c4d48bb7620ef3b5f151dcbd46bcef84110d90"
+    },
+    {
+      "path": "jobs.json",
+      "bytes": 3678,
+      "sha256": "bed3e9b093b1d1bcfda425e70f3f5c63c62413517f987e93f4f9574576d1c208"
+    },
+    {
+      "path": "run.py",
+      "bytes": 4073,
+      "sha256": "7b6dc073e5b8fb7889f43ec53035ed99c7c0059c217656269e2067d8a6a599b9"
+    }
+  ]
+}

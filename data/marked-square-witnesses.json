@@ -1,0 +1,4042 @@
+{
+  "labels": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "capRows": 120,
+  "caps": [
+    {
+      "type": "one mark",
+      "merge": [],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 16,
+      "witnesses": [
+        {
+          "pins": "0000",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "001110"
+        },
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "101010"
+        },
+        {
+          "pins": "1100",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0110",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110001"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1001",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "001110"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0011",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "101100"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1111",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 16,
+      "witnesses": [
+        {
+          "pins": "0000",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "101010"
+        },
+        {
+          "pins": "1100",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010011"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "101010"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "001101"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0011",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "101100"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "101100"
+        },
+        {
+          "pins": "1111",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "011010"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          0,
+          2
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "101010"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "100101"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          0,
+          2
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "101010"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "100101"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "001110"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "101100"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "001110"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "100101"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "011010"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "101100"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 2,
+      "witnesses": [
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        }
+      ]
+    },
+    {
+      "type": "one mark",
+      "merge": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 2,
+      "witnesses": [
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "010101"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "110010"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 16,
+      "witnesses": [
+        {
+          "pins": "0000",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01101100"
+        },
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "00110110"
+        },
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "10101100"
+        },
+        {
+          "pins": "1100",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01110100"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "11001001"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0110",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "11001001"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "10000111"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "1001",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00110110"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0011",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "11001100"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "01010011"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "cap": "11001100"
+        },
+        {
+          "pins": "1111",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01101100"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 16,
+      "witnesses": [
+        {
+          "pins": "0000",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01101100"
+        },
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "01011001"
+        },
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01110100"
+        },
+        {
+          "pins": "1100",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "01011001"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "10100110"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "10101100"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "00110011"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "11001100"
+        },
+        {
+          "pins": "1001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0011",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10100110"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "10001011"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "11001100"
+        },
+        {
+          "pins": "1111",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cap": "01101100"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          0,
+          2
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01110100"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "00110011"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01010011"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          0,
+          2
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "0100",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01110100"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "1110",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "00110011"
+        },
+        {
+          "pins": "0001",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1011",
+          "addedMatchesAtSite": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "cap": "01010011"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "00110110"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "10100110"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "11001100"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 6,
+      "witnesses": [
+        {
+          "pins": "1000",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "00110110"
+        },
+        {
+          "pins": "0010",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "10100110"
+        },
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        },
+        {
+          "pins": "1101",
+          "addedMatchesAtSite": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "cap": "01111000"
+        },
+        {
+          "pins": "0111",
+          "addedMatchesAtSite": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cap": "11001100"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "checks": 2,
+      "witnesses": [
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        }
+      ]
+    },
+    {
+      "type": "opposite marks",
+      "merge": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "checks": 2,
+      "witnesses": [
+        {
+          "pins": "1010",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "00101011"
+        },
+        {
+          "pins": "0101",
+          "addedMatchesAtSite": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cap": "10111000"
+        }
+      ]
+    }
+  ],
+  "restorations": 120,
+  "restoration": [
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        0,
+        8
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        8,
+        0
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        0,
+        7,
+        8
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        0,
+        8,
+        7
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        8,
+        7,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        8,
+        0,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        0,
+        8
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        8,
+        0
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        8,
+        0,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        0,
+        7,
+        0
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        0,
+        0,
+        7
+      ],
+      "mask": 12687
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        7,
+        0,
+        0
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        1,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        5,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        7,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        5,
+        7,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        5,
+        1,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        1,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        5,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        0,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        5,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        5,
+        0,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        5,
+        1,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        7,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        5,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        0,
+        5
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        5,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        5,
+        0,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        5,
+        7,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        0,
+        7,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        0,
+        1,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        7,
+        0,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        7,
+        1,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        1,
+        0,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        1,
+        7,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        1,
+        6
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        6,
+        1
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        7,
+        6
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        6,
+        7,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        6,
+        1,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        1,
+        6
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        6,
+        1
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        0,
+        6
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        6,
+        0
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        6,
+        0,
+        1
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        6,
+        1,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        7,
+        6
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        6,
+        7
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        0,
+        6
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        6,
+        0
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        6,
+        0,
+        7
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        6,
+        7,
+        0
+      ],
+      "mask": 12471
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        0,
+        7,
+        1
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        0,
+        1,
+        7
+      ],
+      "mask": 12531
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        7,
+        0,
+        1
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        7,
+        1,
+        0
+      ],
+      "mask": 12635
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        1,
+        0,
+        7
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "one mark",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        1,
+        7,
+        0
+      ],
+      "mask": 12755
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        0,
+        8
+      ],
+      "mask": 55699
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        8,
+        0
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        0,
+        7,
+        8
+      ],
+      "mask": 30991
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        0,
+        8,
+        7
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        8,
+        7,
+        0
+      ],
+      "mask": 30991
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        0,
+        8,
+        0,
+        7
+      ],
+      "mask": 55699
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        0,
+        8
+      ],
+      "mask": 52495
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        8,
+        0
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        7,
+        8,
+        0,
+        0
+      ],
+      "mask": 52495
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        0,
+        7,
+        0
+      ],
+      "mask": 30991
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        0,
+        0,
+        7
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "ports": [
+        8,
+        7,
+        0,
+        0
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        1,
+        5
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        5,
+        1
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        7,
+        5
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        5,
+        7,
+        1
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        0,
+        5,
+        1,
+        7
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        1,
+        5
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        5,
+        1
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        0,
+        5
+      ],
+      "mask": 52271
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        5,
+        0
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        5,
+        0,
+        1
+      ],
+      "mask": 52271
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        7,
+        5,
+        1,
+        0
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        7,
+        5
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        5,
+        7
+      ],
+      "mask": 30161
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        0,
+        5
+      ],
+      "mask": 52465
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        5,
+        0
+      ],
+      "mask": 30161
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        5,
+        0,
+        7
+      ],
+      "mask": 52465
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        1,
+        5,
+        7,
+        0
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        0,
+        7,
+        1
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        0,
+        1,
+        7
+      ],
+      "mask": 30161
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        7,
+        0,
+        1
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        7,
+        1,
+        0
+      ],
+      "mask": 30161
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        1,
+        0,
+        7
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "ports": [
+        5,
+        1,
+        7,
+        0
+      ],
+      "mask": 30767
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        1,
+        6
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        7,
+        6,
+        1
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        7,
+        6
+      ],
+      "mask": 30799
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        6,
+        7,
+        1
+      ],
+      "mask": 30799
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        0,
+        6,
+        1,
+        7
+      ],
+      "mask": 30901
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        1,
+        6
+      ],
+      "mask": 30961
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        0,
+        6,
+        1
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        0,
+        6
+      ],
+      "mask": 52303
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        1,
+        6,
+        0
+      ],
+      "mask": 30863
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        6,
+        0,
+        1
+      ],
+      "mask": 52303
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        7,
+        6,
+        1,
+        0
+      ],
+      "mask": 30901
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        7,
+        6
+      ],
+      "mask": 30799
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        0,
+        6,
+        7
+      ],
+      "mask": 29877
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        0,
+        6
+      ],
+      "mask": 52465
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        7,
+        6,
+        0
+      ],
+      "mask": 29877
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        6,
+        0,
+        7
+      ],
+      "mask": 52405
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        1,
+        6,
+        7,
+        0
+      ],
+      "mask": 30799
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        0,
+        7,
+        1
+      ],
+      "mask": 30799
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        0,
+        1,
+        7
+      ],
+      "mask": 29877
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        7,
+        0,
+        1
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        7,
+        1,
+        0
+      ],
+      "mask": 29877
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        1,
+        0,
+        7
+      ],
+      "mask": 52367
+    },
+    {
+      "type": "opposite marks",
+      "deleted": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "ports": [
+        6,
+        1,
+        7,
+        0
+      ],
+      "mask": 30799
+    }
+  ],
+  "edgePairOrbits": [
+    {
+      "i": 0,
+      "j": 1,
+      "edge1": [
+        0,
+        7
+      ],
+      "edge2": [
+        0,
+        8
+      ],
+      "size": 30,
+      "incident": true
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "edge1": [
+        0,
+        7
+      ],
+      "edge2": [
+        1,
+        5
+      ],
+      "size": 15,
+      "incident": false
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "edge1": [
+        0,
+        7
+      ],
+      "edge2": [
+        1,
+        6
+      ],
+      "size": 60,
+      "incident": false
+    }
+  ]
+}
