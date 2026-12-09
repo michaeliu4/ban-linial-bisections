@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "raw_words": {
+    "pin_SS": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "adjacent_active": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "SSS": [
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ]
+  },
+  "repairs": {
+    "section_4_2_patches": 5,
+    "section_4_3_neutral_patches": 2,
+    "signs_each": 2
+  },
+  "ten_vertex_caps": {
+    "requests": {
+      "1_zero": 12,
+      "1_two": 12,
+      "2_guard": 12,
+      "3_pair": 60,
+      "4_same_pair": 30,
+      "5_same_triple": 40
+    },
+    "minimum_solutions": {
+      "1_zero": 2,
+      "1_two": 2,
+      "2_guard": 1,
+      "3_pair": 2,
+      "4_same_pair": 1,
+      "5_same_triple": 1
+    }
+  },
+  "reroots": {
+    "rerooted_exteriors": 6,
+    "claw_assignments": 96
+  },
+  "bounded_exterior_switches": {
+    "two_midpoints": {
+      "old_orientation_exterior_charge_change": 2,
+      "required_cap_charge": -2,
+      "signs_checked": 2
+    },
+    "p_v1_h": {
+      "old_orientation_exterior_charge_change": -2,
+      "required_cap_charge": 2,
+      "signs_checked": 2
+    },
+    "p_u_h_t": {
+      "old_orientation_exterior_charge_change": -4,
+      "required_cap_charge": 4,
+      "signs_checked": 2
+    },
+    "three_contact_star": {
+      "old_orientation_exterior_charge_change": -4,
+      "required_cap_charge": 4,
+      "signs_checked": 2
+    }
+  },
+  "falsifying_controls": 5,
+  "scope": "literal local patches only; see module docstring for exclusions"
+}
