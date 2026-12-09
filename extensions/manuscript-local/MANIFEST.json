@@ -1,0 +1,40 @@
+{
+  "description": "Independent finite local checkers and full expected outputs; paths relative to this directory.",
+  "files": [
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1372,
+      "sha256": "ab19b1a89a04a862baa7bc9dc7f50b8415b85e19eb092fa4062ee45df411f11d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6444,
+      "sha256": "6c4c274799e3b82eb9f83e2c74abe1c81827c046de765cbf6865fa15c8775518"
+    },
+    {
+      "path": "check_births-expected.json",
+      "bytes": 11870,
+      "sha256": "9ed35e4b4b5f5402af254fe5de3891e1b36044b3705ea32af16507b1527c090f"
+    },
+    {
+      "path": "check_births.py",
+      "bytes": 6132,
+      "sha256": "601ea3afd3c96bfb89519fc6e2de72c72bac69336ba5c3bcc599df688cd77c8c"
+    },
+    {
+      "path": "check_words-expected.json",
+      "bytes": 1648,
+      "sha256": "8ad69f5ecf3c452050a876ddf450d054ff650e375b72886cb9211af56a9e4a5b"
+    },
+    {
+      "path": "check_words.py",
+      "bytes": 15219,
+      "sha256": "b3b0f34594ab4b8ed8dd70534d7c71caab3d4767d083b6856be6cbb21cf42ce7"
+    },
+    {
+      "path": "run.py",
+      "bytes": 1320,
+      "sha256": "4a12f2ba4a8d57bbff6e65e2703e95242aad40dffe3b78b5af9c26234fbc2fb5"
+    }
+  ]
+}

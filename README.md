@@ -121,3 +121,18 @@ This uses Python's standard library only. See the extension README for exact
 scope, source citations, labels and optional live-source/solver replay. The
 core `python3 run.py` command and its 25 jobs remain unchanged; the v1.0.0 tag
 and release assets retain their original bytes.
+
+## Local words and raw birth checks (v1.2.0)
+
+The [manuscript-local addition](extensions/manuscript-local/README.md) supplies
+independent executable checks of the finite raw words and cap calculations
+in §§3.2, 4.2 and 4.3, and all 14 raw birth configurations in §5.4. Run:
+
+```sh
+python3 extensions/manuscript-local/run.py
+```
+
+It uses Python's standard library only and includes falsifying controls.
+The accompanying README gives exact coverage and distinguishes the tested
+finite models from structural proof obligations. All previous core checks
+and all 2,046 order-44 rooted witnesses are retained.

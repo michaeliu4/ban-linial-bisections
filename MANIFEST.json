@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6741,
-      "sha256": "e74d101a193140bed58dc6ba0e1d6401897fde333eef90de01a029f57e79d516"
+      "bytes": 7349,
+      "sha256": "bd63cb8021143bfc35e547c30efeba037c12a1c3350414fb71c53102e70c0799"
     },
     {
       "path": "checks/adjacent-triangles.js",

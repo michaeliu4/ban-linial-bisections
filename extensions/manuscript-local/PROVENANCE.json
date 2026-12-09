@@ -1,0 +1,33 @@
+{
+  "description": "Independent executable reconstruction of local finite calculations from the stated manuscript. No manuscript text or account records are distributed.",
+  "sources": [
+    {
+      "file": "fork.tex",
+      "sha256": "fc7a633fa8bf152a61fe2364f495ad1740191fad6ade3630980836475207a1ab",
+      "sections": [
+        "3.2"
+      ]
+    },
+    {
+      "file": "contacts.tex",
+      "sha256": "53fef049058bfd4c7038ebada96a6e980feec6591279c835c0c7d4109fcbbd58",
+      "sections": [
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "file": "strip.tex",
+      "sha256": "ef6504cdf9651ec0fcb9f0f10df1c27fb0e3a161836fbd16cba5bf4d7b851770",
+      "sections": [
+        "5.1",
+        "5.2",
+        "5.4"
+      ]
+    }
+  ],
+  "birth_checker_origin": "New independent literal reconstruction from seed edges/signs, left growth and raw-birth incidence recipe. Not extracted from old code or inferred from saved counts.",
+  "birth_output": "All 14 BFS paths and relative cost traces are newly recomputed. The source native-cost-only falsifying controls must each fail.",
+  "preserved_previous_work": "All 25 core jobs and the order-44 2046-witness extension remain unchanged.",
+  "scope_limit": "These programs verify the specified local finite predicates. They do not prove global structural reductions, arbitrary-depth inheritance, or the manuscript theorem."
+}
